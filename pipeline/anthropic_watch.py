@@ -71,6 +71,10 @@ def fetch(url):
 
 ITEM = re.compile(r'"title":"((?:[^"\\]|\\.)+)","slug":\{"current":"([a-z0-9-]+)"\}.{0,300}?'
                   r'"publishedOn":"(\d{4}-\d\d-\d\d)"(?:,"category":"([^"]*)")?', re.S)
+# 2026-12 列表页换了数据形状:publishedOn 在前、分类挪进 cardTeams、slug 带 _type、title 在后。旧形状只剩 relatedArticles 里还有,
+# 所以旧正则照样能匹配出一堆(不会报「解析出 0 篇」),新文章却一篇都看不见 —— 12-02《Wellbeing and AI use》因此漏收。两种形状都认。
+ITEM2 = re.compile(r'"publishedOn":"(\d{4}-\d\d-\d\d)"((?:(?!"_id":).){0,800}?)"cardTeams":(\[[^\]]*\]|null),'
+                   r'"slug":\{"_type":"slug","current":"([a-z0-9-]+)"\},"title":"((?:[^"\\]|\\.)+)"', re.S)
 
 
 def discover():
@@ -80,7 +84,9 @@ def discover():
         if len(html) < 50000: raise RuntimeError(f"/{sec} 列表页抓取异常(长度 {len(html)})")
         linked = set(re.findall(r'href="/research/([a-z0-9-]+)"', html))
         n = 0
-        for t, slug, d, cat in ITEM.findall(html):
+        rows = [(t, slug, d, cat) for d, _, teams, slug, t in ITEM2.findall(html)
+                for cat in [(re.findall(r'"title":"([^"]+)"', teams) or [""])[0]]]   # 新形状在前:主列表的分类比 relatedArticles 里的准
+        for t, slug, d, cat in rows + ITEM.findall(html):
             cat = cat or ""
             if (sec == "engineering" and cat == "Engineering") or (sec == "research" and slug in linked):
                 found.setdefault(slug, {"slug": slug, "title": t, "date": d, "cat": cat}); n += 1
