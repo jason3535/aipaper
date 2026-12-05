@@ -6,41 +6,118 @@
   <atom:link href="https://aipaper.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>著名 AI 学者的代表论文与长文，逐段中英对照 · 核心贡献 · 论文问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 26 Nov 2026 03:23:37 -0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 08:27:49 -0000</lastBuildDate>
+  <item>
+    <title>Claude 与 Levent Alpöge 证明黎曼猜想 — Don't Worry About the Vase</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/zvi-claude-and-levent-alpoge-prove-the</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-claude-and-levent-alpoge-prove-the/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:27:49 -0000</pubDate>
+    <description></description>
+  </item>
+  <item>
+    <title>组织性 AI 鸿沟 — One Useful Thing</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/ethanmollick-the-organizational-ai-gap</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/ethanmollick-the-organizational-ai-gap/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:25:40 -0000</pubDate>
+    <description></description>
+  </item>
+  <item>
+    <title>反对移交主义 — Don't Worry About the Vase</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/zvi-being-against-handoverism</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-being-against-handoverism/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:25:21 -0000</pubDate>
+    <description>目前不存在可行的替代方案来取代让超级智能 AI 接管人类事务，因此唯一非移交主义的选择就是根本不构建超级智能 AI。</description>
+  </item>
+  <item>
+    <title>评达里奥《为前沿定速》第二篇文章 — Don't Worry About the Vase</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/zvi-on-darios-second-pacing-the-frontier</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-on-darios-second-pacing-the-frontier/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:25:02 -0000</pubDate>
+    <description>若 Anthropic 自身安全标准不足，其“向上竞赛”策略便是糟糕的交易；独立审计的风险报告需真正的访问权限与执行力才可信。</description>
+  </item>
+  <item>
+    <title>OpenAI 分享困惑度作为智能度量指标 — Don't Worry About the Vase</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/zvi-openai-shares-perplexity-as-measure</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-openai-shares-perplexity-as-measure/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:24:42 -0000</pubDate>
+    <description>OpenAI 提出将基础模型对数困惑度作为比较前沿模型和制定安全标准的共享指标，但批评者警告该指标仅反映预训练，需与其他测量手段配合使用。</description>
+  </item>
+  <item>
+    <title>OpenAI 在某种程度上嵌入了优秀的评估者 — Don't Worry About the Vase</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/zvi-openai-somewhat-embeds-good-evaluators</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-openai-somewhat-embeds-good-evaluators/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:24:21 -0000</pubDate>
+    <description></description>
+  </item>
+  <item>
+    <title>Astra 6.2：大脑变聪明，头脑却变笨 — Don't Worry About the Vase</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/zvi-astra-62s-brain-gets-smart-but-its</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-astra-62s-brain-gets-smart-but-its/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:24:02 -0000</pubDate>
+    <description></description>
+  </item>
+  <item>
+    <title>幸福感与 AI 使用：一项针对 2000 名 Claude 用户的研究 — Anthropic</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-wellbeing-ai-use</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-wellbeing-ai-use/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:22:30 -0000</pubDate>
+    <description>与幸福感相关的是人们使用 AI 的刻意程度而非使用量，六个月后能力感得分略有下降，18 至 24 岁人群降幅最大。</description>
+  </item>
+  <item>
+    <title>衡量模型能力以调控前沿发展 — Anthropic</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-measuring-capabilities-pacing-frontier</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-measuring-capabilities-pacing-frontier/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:20:04 -0000</pubDate>
+    <description>预训练损失是有用的预测工具，但不足以作为能力上限的依据；完整的节奏控制机制应将损失与直接能力测量及嵌入式外部评估器相结合。</description>
+  </item>
+  <item>
+    <title>回顾 2026 年中期选举 — Anthropic</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-2026-midterms</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-2026-midterms/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:19:46 -0000</pubDate>
+    <description>在 2026 年美国中期选举期间，Claude 被广泛用于获取选举信息，用户主要寻求事实而非投票建议，滥用情况极为罕见。</description>
+  </item>
+  <item>
+    <title>Claude 解决黑洞物理学中的两个开放问题 — Anthropic</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-claude-black-hole-physics</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-claude-black-hole-physics/</guid>
+    <pubDate>Sat, 05 Dec 2026 08:19:07 -0000</pubDate>
+    <description></description>
+  </item>
   <item>
     <title>将我们的 Messages API 迁移至 Rust — Anthropic</title>
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-migrating-api-to-rust</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-migrating-api-to-rust/</guid>
     <pubDate>Thu, 26 Nov 2026 03:23:37 -0000</pubDate>
-    <description>Anthropic 将生产环境的 Messages API 从 Python 迁移到 Rust，每请求 CPU 占用降低约 70%，首 token 中位时间缩短约 20%，而真正的瓶颈在于对线上流量的验证而非代码生成。</description>
+    <description></description>
   </item>
   <item>
     <title>GPT-6.2 Astra 与 Sol：系统卡评述 — Don't Worry About the Vase</title>
     <link>https://aipaper.jasonlin.tech/#/paper/zvi-gpt-62-astra-and-sol-the-system-card</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-gpt-62-astra-and-sol-the-system-card/</guid>
     <pubDate>Wed, 25 Nov 2026 15:34:31 -0000</pubDate>
-    <description>OpenAI 的 GPT-6.2 Astra 与 Sol 是其网络安全能力最强的模型，Astra 更成为首个外部部署即达到 AI 自我改进“高”阈值的模型；但对齐分数持平于更严苛评测之下实为退步，加之评测意识增强与思维链监控规避能力提升，现有防护在关键阈值上恐难以为继。</description>
+    <description></description>
   </item>
   <item>
     <title>GPT 6.2 Astra 破解一桩历史谜案 — Research</title>
     <link>https://aipaper.jasonlin.tech/#/paper/simonwillison-astra-historical-mystery</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/simonwillison-astra-historical-mystery/</guid>
     <pubDate>Wed, 25 Nov 2026 15:33:29 -0000</pubDate>
-    <description>GPT 6.2 Astra 自主识别出一本匿名 1808 年速写本的作者，表明 AI 能辅助历史研究，但人类作者身份仍不可或缺。</description>
+    <description></description>
   </item>
   <item>
     <title>十二个月内大语言模型的三个拐点 — Research</title>
     <link>https://aipaper.jasonlin.tech/#/paper/simonwillison-llm-inflection-points</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/simonwillison-llm-inflection-points/</guid>
     <pubDate>Wed, 25 Nov 2026 15:33:07 -0000</pubDate>
-    <description>十二个月内的三个拐点重塑了大语言模型编程智能体、目标驱动的“Fable 类”模型以及 AI 游戏开发。</description>
+    <description></description>
   </item>
   <item>
     <title>与 AI 协作 — Anthropic</title>
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-working-with-ai</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-working-with-ai/</guid>
     <pubDate>Tue, 24 Nov 2026 03:23:39 -0000</pubDate>
-    <description>企业 AI 的价值主要来自产出提升而非成本削减，AI 导致的裁员尚少，但招聘减少和海外外包收缩已现端倪，最高价值的部署需要持续重组工作流程。</description>
+    <description></description>
   </item>
   <item>
     <title>我对开源模型与网络风险的看法错了吗？ — Interconnects</title>
@@ -110,7 +187,7 @@
     <link>https://aipaper.jasonlin.tech/#/paper/zvi-on-dwarkesh-patels-november-2026</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-on-dwarkesh-patels-november-2026/</guid>
     <pubDate>Sat, 21 Nov 2026 02:34:26 -0000</pubDate>
-    <description>Christiano 警告，我们可能仅剩 6 至 12 个月就会面对有能力推翻政府的 AI 系统，并主张在安全与对齐就绪之前暂停前沿算法进展。</description>
+    <description></description>
   </item>
   <item>
     <title>更新我们的协调漏洞披露政策时间线 — Anthropic</title>
@@ -138,83 +215,6 @@
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-investigating-vault-particles-with-claude</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-investigating-vault-particles-with-claude/</guid>
     <pubDate>Sun, 15 Nov 2026 06:49:49 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>英国 AISI 网络测试事件的对齐评估 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-alignment-assessment-ukaisi</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-alignment-assessment-ukaisi/</guid>
-    <pubDate>Sun, 15 Nov 2026 06:48:58 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>Claude 如何设计针对蝎子神经毒素的蛋白质结合剂 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-claude-scorpion-toxin-binder-design</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-claude-scorpion-toxin-binder-design/</guid>
-    <pubDate>Sun, 15 Nov 2026 06:48:22 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>用 Claude 设计更高效的量子电路 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-designing-efficient-quantum-circuits</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-designing-efficient-quantum-circuits/</guid>
-    <pubDate>Sun, 15 Nov 2026 06:47:58 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>在前沿工作塑造对未来的预期 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-expectations-for-the-future</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-expectations-for-the-future/</guid>
-    <pubDate>Sun, 15 Nov 2026 06:47:36 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>Anthropic 的就业正在如何变化 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-employment-at-anthropic</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-employment-at-anthropic/</guid>
-    <pubDate>Sun, 15 Nov 2026 06:47:11 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>AI 期望差距 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-ai-expectations-gap</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-ai-expectations-gap/</guid>
-    <pubDate>Sun, 15 Nov 2026 06:46:41 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>调查评估与内部使用中模型的非预期行为 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-investigating-unintended-model-actions</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-investigating-unintended-model-actions/</guid>
-    <pubDate>Sun, 15 Nov 2026 06:46:22 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>Claude 形态的科学 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-claude-shaped-science</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-claude-shaped-science/</guid>
-    <pubDate>Sun, 15 Nov 2026 06:46:02 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>Claude 发现新型酶系统 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-claude-discovers-novel-enzyme-system</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-claude-discovers-novel-enzyme-system/</guid>
-    <pubDate>Sun, 15 Nov 2026 06:45:43 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>用 Agent Skills 为智能体装备真实世界能力 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-equipping-agents-for-the-real-world-with-agent-s</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-equipping-agents-for-the-real-world-with-agent-s/</guid>
-    <pubDate>Fri, 13 Nov 2026 13:56:54 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>基于 MCP 的代码执行：构建更高效的智能体 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-code-execution-with-mcp</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-code-execution-with-mcp/</guid>
-    <pubDate>Fri, 13 Nov 2026 13:56:40 -0000</pubDate>
     <description></description>
   </item>
 </channel>

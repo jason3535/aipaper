@@ -42,7 +42,8 @@ CHROME_PARA = re.compile(
     r"^\s*(Discover more from\b|By subscribing,? you agree\b|Thanks for reading\b|Share this post\b|"
     r"Subscribe\s*$|Continue reading\b|©\s*\d{4}[^\n]{0,80}(Privacy|Terms|Substack)|"
     r"This site requires JavaScript|Type your email|Already have an account\?|Posted \d{1,2}(st|nd|rd|th) \w+ \d{4} at |"
-    r"([a-z][\w.-]* \d[\d,]*,? ){2,}[a-z][\w.-]* \d[\d,]*\s*$)", re.I)   # 倒数第二项:Willison 文末「Posted … · Follow me on Mastodon」;末项:Willison 标签计数行「history 42, ai 2,339, …」
+    r"([a-z][\w.-]* \d[\d,]*,? ){2,}[a-z][\w.-]* \d[\d,]*\s*$|"
+    r"\*\s+0[1-9]\s+\S.{0,160}$)", re.I)   # 末项(2026-12-05):anthropic.com 新版文内目录「* 02 Advantages of loss…」(补零编号 01–09 的列表项;不认 * 99/* 2024);倒数第三项:Willison 文末「Posted … · Follow me on Mastodon」;倒数第二项:Willison 标签计数行「history 42, ai 2,339, …」
 
 def _ptext(p):
     """paras 在翻译前是纯字符串、翻译后是 {en,zh} dict —— strip_chrome 两个阶段都会被调,
@@ -215,6 +216,7 @@ def parse_md(md, title_hint=""):
     body = md[idx + len("Markdown Content:"):] if idx >= 0 else md
     secs = []; cur = {"sec": "Overview", "paras": [], "q": []}
     fig_pending = None
+    last_qlen = 0   # 上一条引文行的原始长度(硬换行合并用)
     code = None   # 围栏代码块:整块作为一段 "```\n…\n```"(前端 mdHtml 渲染成 <pre>),不翻译。
     # 以前逐行当正文:短行被 40 字门槛丢掉、长行各成一段并被翻译,
     # 2026-11-13 Anthropic code-execution-with-mcp 一篇 31 段代码碎片(audit_filing 小写开头 FAIL)。
@@ -278,6 +280,14 @@ def parse_md(md, title_hint=""):
         # 混进正文(len>40 拦不住)。2026-08-23 Raschka 两篇各混进 20+ 段这种壳。
         # 替换后再判一次:只剩空锚链接或裸 URL 的,不是正文。
         if re.fullmatch(r"\[\s*\]\(\S*\)|<?https?://\S+>?", t): continue
+        # 硬换行引文接回上一段(2026-12-05 Zvi Riemann 一篇:数学家原文每行 ~80 字符一个 > 行,切成 9 段小写开头碎片,
+        # audit_filing FAIL)。条件:上一段也是引文、上一行长度像折行宽度(60–100)、不以句末标点结尾、本行小写开头。
+        # 短推文「Teortaxes: That is…」(<60)接小写回复不会被误并。
+        if isq and cur["q"] and cur["q"][-1] == 1 and t[:1].islower() and 60 <= last_qlen <= 100 \
+           and not re.search(r"[.!?:;\"”’)\]]\s*$", cur["paras"][-1]):
+            cur["paras"][-1] += " " + t; last_qlen = len(t)
+            continue
+        last_qlen = len(t) if isq else 0
         # 引文多是推文/对话短句(「Jesus is real.」),门槛放低;正文仍按 40 字滤掉碎片
         if len(t) > (12 if isq else 40):
             cur["paras"].append(t); cur["q"].append(1 if isq else 0)

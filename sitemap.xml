@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aipaper.jasonlin.tech/</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://aipaper.jasonlin.tech/pp/anthropic/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/pp/anthropic/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/pp/zvi/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/pp/ethanmollick/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/simonwillison/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://aipaper.jasonlin.tech/pp/zvi/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/sebastianraschka/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/nathanlambert/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/arvindnarayanan/</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://aipaper.jasonlin.tech/pp/ethanmollick/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/deepseek/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/akhiadbercovich/</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/xiaomimimo/</loc><lastmod>2026-10-08</lastmod></url>
@@ -244,13 +244,24 @@
   <url><loc>https://aipaper.jasonlin.tech/pp/hopfield/</loc><lastmod>1982-04-01</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/rosenblatt/</loc><lastmod>1958-11-01</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/mcculloch/</loc><lastmod>1943-12-01</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/p/anthropic-measuring-capabilities-pacing-frontier/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/p/zvi-being-against-handoverism/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/p/anthropic-2026-midterms/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/p/anthropic-wellbeing-ai-use/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/p/zvi-on-darios-second-pacing-the-frontier/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/p/zvi-openai-shares-perplexity-as-measure/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/p/ethanmollick-the-organizational-ai-gap/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/p/zvi-openai-somewhat-embeds-good-evaluators/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/p/zvi-astra-62s-brain-gets-smart-but-its/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/anthropic-migrating-api-to-rust/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/p/zvi-claude-and-levent-alpoge-prove-the/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/simonwillison-llm-inflection-points/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/simonwillison-astra-historical-mystery/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/anthropic-working-with-ai/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/zvi-gpt-62-astra-and-sol-the-system-card/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/zvi-on-dwarkesh-patels-november-2026/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/zvi-quickly-theres-no-time/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/p/anthropic-claude-black-hole-physics/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/anthropic-coordinated-vulnerability-disclosure-timelines/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/zvi-fable-52-is-the-new-bazooka/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/sebastianraschka-understanding-positional-embeddings/</loc><lastmod>2026-11-15</lastmod></url>

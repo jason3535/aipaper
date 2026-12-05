@@ -132,7 +132,7 @@ def main():
         label = "Anthropic Engineering" if x["cat"] == "Engineering" else "Anthropic Research"
         fields = ",".join(FIELD_BY_CAT.get(x["cat"], ["nlp"]))
         log(f"  收录 {x['date']} [{x['cat'] or '-'}] {x['title'][:60]}")
-        rc, out = run(["python3", "pipeline/add_article.py", "--url", url, "--pid", "anthropic", "--org", "Anthropic",
+        rc, out = run([sys.executable, "pipeline/add_article.py", "--url", url, "--pid", "anthropic", "--org", "Anthropic",
                        "--label", label, "--fields", fields, "--date", x["date"]], timeout=3600, env=env)
         st.setdefault(x["slug"], {"tries": 0})["tries"] += 1
         pid = f"anthropic-{x['slug'][:48]}"

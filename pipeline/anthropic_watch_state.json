@@ -58,5 +58,21 @@
  "migrating-api-to-rust": {
   "tries": 1,
   "ok": "anthropic-migrating-api-to-rust"
+ },
+ "claude-black-hole-physics": {
+  "tries": 1,
+  "ok": "anthropic-claude-black-hole-physics"
+ },
+ "wellbeing-ai-use": {
+  "tries": 1,
+  "ok": "anthropic-wellbeing-ai-use"
+ },
+ "2026-midterms": {
+  "tries": 1,
+  "ok": "anthropic-2026-midterms"
+ },
+ "measuring-capabilities-pacing-frontier": {
+  "tries": 1,
+  "ok": "anthropic-measuring-capabilities-pacing-frontier"
  }
 }
