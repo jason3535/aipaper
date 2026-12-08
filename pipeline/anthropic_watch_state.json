@@ -74,5 +74,9 @@
  "measuring-capabilities-pacing-frontier": {
   "tries": 1,
   "ok": "anthropic-measuring-capabilities-pacing-frontier"
+ },
+ "social-science-rct": {
+  "tries": 1,
+  "ok": "anthropic-social-science-rct"
  }
 }

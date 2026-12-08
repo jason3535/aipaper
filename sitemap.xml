@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aipaper.jasonlin.tech/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://aipaper.jasonlin.tech/pp/anthropic/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/pp/anthropic/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/zvi/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/ethanmollick/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/simonwillison/</loc><lastmod>2026-11-24</lastmod></url>
@@ -244,6 +244,7 @@
   <url><loc>https://aipaper.jasonlin.tech/pp/hopfield/</loc><lastmod>1982-04-01</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/rosenblatt/</loc><lastmod>1958-11-01</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/pp/mcculloch/</loc><lastmod>1943-12-01</lastmod></url>
+  <url><loc>https://aipaper.jasonlin.tech/p/anthropic-social-science-rct/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/anthropic-measuring-capabilities-pacing-frontier/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/zvi-being-against-handoverism/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://aipaper.jasonlin.tech/p/anthropic-2026-midterms/</loc><lastmod>2026-12-03</lastmod></url>

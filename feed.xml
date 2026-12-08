@@ -6,7 +6,14 @@
   <atom:link href="https://aipaper.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>著名 AI 学者的代表论文与长文，逐段中英对照 · 核心贡献 · 论文问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 05 Dec 2026 08:27:49 -0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 03:23:31 -0000</lastBuildDate>
+  <item>
+    <title>编码智能体能否加速社会科学研究？ — Anthropic</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-social-science-rct</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-social-science-rct/</guid>
+    <pubDate>Tue, 08 Dec 2026 03:23:31 -0000</pubDate>
+    <description>免费提供编码智能体使实证项目启动量增加 14%，但六个月内论文投稿数量与质量均未提升，因为真正的瓶颈是数据可得性与写作，而非编码。</description>
+  </item>
   <item>
     <title>Claude 与 Levent Alpöge 证明黎曼猜想 — Don't Worry About the Vase</title>
     <link>https://aipaper.jasonlin.tech/#/paper/zvi-claude-and-levent-alpoge-prove-the</link>
@@ -40,7 +47,7 @@
     <link>https://aipaper.jasonlin.tech/#/paper/zvi-openai-shares-perplexity-as-measure</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-openai-shares-perplexity-as-measure/</guid>
     <pubDate>Sat, 05 Dec 2026 08:24:42 -0000</pubDate>
-    <description>OpenAI 提出将基础模型对数困惑度作为比较前沿模型和制定安全标准的共享指标，但批评者警告该指标仅反映预训练，需与其他测量手段配合使用。</description>
+    <description></description>
   </item>
   <item>
     <title>OpenAI 在某种程度上嵌入了优秀的评估者 — Don't Worry About the Vase</title>
@@ -208,13 +215,6 @@
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-teaching-ai-to-build-scientific-models</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-teaching-ai-to-build-scientific-models/</guid>
     <pubDate>Sun, 15 Nov 2026 06:50:14 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>利用 Claude 研究穹窿体颗粒 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-investigating-vault-particles-with-claude</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-investigating-vault-particles-with-claude/</guid>
-    <pubDate>Sun, 15 Nov 2026 06:49:49 -0000</pubDate>
     <description></description>
   </item>
 </channel>
