@@ -6,7 +6,14 @@
   <atom:link href="https://aipaper.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>著名 AI 学者的代表论文与长文，逐段中英对照 · 核心贡献 · 论文问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 08 Dec 2026 03:23:31 -0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 03:23:24 -0000</lastBuildDate>
+  <item>
+    <title>一颗隐藏在公开数据中的新矮行星 — Anthropic</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-new-dwarf-planet-hidden-in-public-data</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-new-dwarf-planet-hidden-in-public-data/</guid>
+    <pubDate>Wed, 09 Dec 2026 03:23:24 -0000</pubDate>
+    <description>研究人员利用移位叠加技术在公开的 TESS 档案图像中发现了一颗直径约 700–900 公里的矮行星候选体，该发现由 AI 模型在约五小时内初步识别，并经多个望远镜确认及 MIT 团队独立验证。</description>
+  </item>
   <item>
     <title>编码智能体能否加速社会科学研究？ — Anthropic</title>
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-social-science-rct</link>
@@ -40,7 +47,7 @@
     <link>https://aipaper.jasonlin.tech/#/paper/zvi-on-darios-second-pacing-the-frontier</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-on-darios-second-pacing-the-frontier/</guid>
     <pubDate>Sat, 05 Dec 2026 08:25:02 -0000</pubDate>
-    <description>若 Anthropic 自身安全标准不足，其“向上竞赛”策略便是糟糕的交易；独立审计的风险报告需真正的访问权限与执行力才可信。</description>
+    <description></description>
   </item>
   <item>
     <title>OpenAI 分享困惑度作为智能度量指标 — Don't Worry About the Vase</title>
@@ -208,13 +215,6 @@
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-provable-inference</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-provable-inference/</guid>
     <pubDate>Thu, 19 Nov 2026 15:22:32 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>教 AI 构建科学模型 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-teaching-ai-to-build-scientific-models</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-teaching-ai-to-build-scientific-models/</guid>
-    <pubDate>Sun, 15 Nov 2026 06:50:14 -0000</pubDate>
     <description></description>
   </item>
 </channel>

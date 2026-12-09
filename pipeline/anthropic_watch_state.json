@@ -78,5 +78,9 @@
  "social-science-rct": {
   "tries": 1,
   "ok": "anthropic-social-science-rct"
+ },
+ "new-dwarf-planet-hidden-in-public-data": {
+  "tries": 1,
+  "ok": "anthropic-new-dwarf-planet-hidden-in-public-data"
  }
 }
