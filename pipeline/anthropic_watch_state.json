@@ -82,5 +82,13 @@
  "new-dwarf-planet-hidden-in-public-data": {
   "tries": 1,
   "ok": "anthropic-new-dwarf-planet-hidden-in-public-data"
+ },
+ "multi-agent-governance": {
+  "tries": 1,
+  "ok": "anthropic-multi-agent-governance"
+ },
+ "acceleration-in-ai-capabilities": {
+  "tries": 1,
+  "ok": "anthropic-acceleration-in-ai-capabilities"
  }
 }

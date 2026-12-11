@@ -6,7 +6,21 @@
   <atom:link href="https://aipaper.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>著名 AI 学者的代表论文与长文，逐段中英对照 · 核心贡献 · 论文问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 09 Dec 2026 03:23:24 -0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 03:23:52 -0000</lastBuildDate>
+  <item>
+    <title>理解人工智能能力的加速 — Anthropic</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-acceleration-in-ai-capabilities</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-acceleration-in-ai-capabilities/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:23:52 -0000</pubDate>
+    <description>AI 自我强化的研究循环受边际收益递减和任务异质性抑制，但情景分析表明一场剧烈的能力加速可能正在发生，多数情景到 2028 年底超过 300 个 AECI 点。</description>
+  </item>
+  <item>
+    <title>多智能体治理的政治经济学 — Anthropic</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-multi-agent-governance</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-multi-agent-governance/</guid>
+    <pubDate>Fri, 11 Dec 2026 03:23:30 -0000</pubDate>
+    <description>政治经济学中的制度性方案，尤其是明确且有针对性的规定性规则，比基于激励的干预更能可靠地促进多智能体 AI 系统的合作。</description>
+  </item>
   <item>
     <title>一颗隐藏在公开数据中的新矮行星 — Anthropic</title>
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-new-dwarf-planet-hidden-in-public-data</link>
@@ -75,7 +89,7 @@
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-wellbeing-ai-use</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-wellbeing-ai-use/</guid>
     <pubDate>Sat, 05 Dec 2026 08:22:30 -0000</pubDate>
-    <description>与幸福感相关的是人们使用 AI 的刻意程度而非使用量，六个月后能力感得分略有下降，18 至 24 岁人群降幅最大。</description>
+    <description></description>
   </item>
   <item>
     <title>衡量模型能力以调控前沿发展 — Anthropic</title>
@@ -89,7 +103,7 @@
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-2026-midterms</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-2026-midterms/</guid>
     <pubDate>Sat, 05 Dec 2026 08:19:46 -0000</pubDate>
-    <description>在 2026 年美国中期选举期间，Claude 被广泛用于获取选举信息，用户主要寻求事实而非投票建议，滥用情况极为罕见。</description>
+    <description></description>
   </item>
   <item>
     <title>Claude 解决黑洞物理学中的两个开放问题 — Anthropic</title>
@@ -201,20 +215,6 @@
     <link>https://aipaper.jasonlin.tech/#/paper/zvi-on-dwarkesh-patels-november-2026</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-on-dwarkesh-patels-november-2026/</guid>
     <pubDate>Sat, 21 Nov 2026 02:34:26 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>更新我们的协调漏洞披露政策时间线 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-coordinated-vulnerability-disclosure-timelines</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-coordinated-vulnerability-disclosure-timelines/</guid>
-    <pubDate>Thu, 19 Nov 2026 15:22:45 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>大语言模型可证明推理的进展 — Anthropic</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-provable-inference</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-provable-inference/</guid>
-    <pubDate>Thu, 19 Nov 2026 15:22:32 -0000</pubDate>
     <description></description>
   </item>
 </channel>
