@@ -6,7 +6,14 @@
   <atom:link href="https://aipaper.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>著名 AI 学者的代表论文与长文，逐段中英对照 · 核心贡献 · 论文问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 16 Dec 2026 03:23:34 -0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 03:23:34 -0000</lastBuildDate>
+  <item>
+    <title>FlashProve 进展：新功能与效率提升 — Anthropic</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-progress-on-flashprove</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-progress-on-flashprove/</guid>
+    <pubDate>Mon, 21 Dec 2026 03:23:34 -0000</pubDate>
+    <description>FlashProve 新增架构隐藏与安全防护证明功能，单张 H100 的证明吞吐量最高提升至每秒 3,680 个 token，但仍属未经审计的研究原型。</description>
+  </item>
   <item>
     <title>Anthropic 经济指数报告：暗流 — Anthropic</title>
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-economic-index-december-2026-report</link>
@@ -47,7 +54,7 @@
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-social-science-rct</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-social-science-rct/</guid>
     <pubDate>Tue, 08 Dec 2026 03:23:31 -0000</pubDate>
-    <description>免费提供编码智能体使实证项目启动量增加 14%，但六个月内论文投稿数量与质量均未提升，因为真正的瓶颈是数据可得性与写作，而非编码。</description>
+    <description></description>
   </item>
   <item>
     <title>Claude 与 Levent Alpöge 证明黎曼猜想 — Don't Worry About the Vase</title>
@@ -208,13 +215,6 @@
     <link>https://aipaper.jasonlin.tech/#/paper/zvi-fable-and-mythos-52-the-system-card</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-fable-and-mythos-52-the-system-card/</guid>
     <pubDate>Sat, 21 Nov 2026 02:35:51 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>Fable 5.2 是新型火箭筒 — Don't Worry About the Vase</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/zvi-fable-52-is-the-new-bazooka</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/zvi-fable-52-is-the-new-bazooka/</guid>
-    <pubDate>Sat, 21 Nov 2026 02:35:17 -0000</pubDate>
     <description></description>
   </item>
 </channel>

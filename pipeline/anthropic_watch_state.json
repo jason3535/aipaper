@@ -98,5 +98,9 @@
  "economic-index-december-2026-report": {
   "tries": 1,
   "ok": "anthropic-economic-index-december-2026-report"
+ },
+ "progress-on-flashprove": {
+  "tries": 1,
+  "ok": "anthropic-progress-on-flashprove"
  }
 }
