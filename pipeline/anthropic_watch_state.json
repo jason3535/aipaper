@@ -102,5 +102,13 @@
  "progress-on-flashprove": {
   "tries": 1,
   "ok": "anthropic-progress-on-flashprove"
+ },
+ "aligning-claude": {
+  "tries": 1,
+  "ok": "anthropic-aligning-claude"
+ },
+ "ai-changing-ai-research": {
+  "tries": 1,
+  "ok": "anthropic-ai-changing-ai-research"
  }
 }
