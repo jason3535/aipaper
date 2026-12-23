@@ -6,7 +6,14 @@
   <atom:link href="https://aipaper.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>著名 AI 学者的代表论文与长文，逐段中英对照 · 核心贡献 · 论文问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 22 Dec 2026 03:23:38 -0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 03:23:53 -0000</lastBuildDate>
+  <item>
+    <title>Claude 会发现暗物质吗？不会，但它能帮上大忙 — Anthropic</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-will-claude-discover-dark-matter</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-will-claude-discover-dark-matter/</guid>
+    <pubDate>Wed, 23 Dec 2026 03:23:53 -0000</pubDate>
+    <description>Claude 本身无法发现暗物质，但它帮助开发的开源有限元代码包让轴子探测实验更可行、成本约减半。</description>
+  </item>
   <item>
     <title>AI 如何改变 AI 研究 — Anthropic</title>
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-ai-changing-ai-research</link>
@@ -47,7 +54,7 @@
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-acceleration-in-ai-capabilities</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-acceleration-in-ai-capabilities/</guid>
     <pubDate>Fri, 11 Dec 2026 03:23:52 -0000</pubDate>
-    <description>AI 自我强化的研究循环受边际收益递减和任务异质性抑制，但情景分析表明一场剧烈的能力加速可能正在发生，多数情景到 2028 年底超过 300 个 AECI 点。</description>
+    <description></description>
   </item>
   <item>
     <title>多智能体治理的政治经济学 — Anthropic</title>
@@ -208,13 +215,6 @@
     <link>https://aipaper.jasonlin.tech/#/paper/ethanmollick-fable-52-and-jagged-agi</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/ethanmollick-fable-52-and-jagged-agi/</guid>
     <pubDate>Sat, 21 Nov 2026 02:38:19 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>没有黄仁勋的开源 AI — Interconnects</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/nathanlambert-open-source-ai-without-jensen</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/nathanlambert-open-source-ai-without-jensen/</guid>
-    <pubDate>Sat, 21 Nov 2026 02:37:03 -0000</pubDate>
     <description></description>
   </item>
 </channel>

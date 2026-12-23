@@ -110,5 +110,9 @@
  "ai-changing-ai-research": {
   "tries": 1,
   "ok": "anthropic-ai-changing-ai-research"
+ },
+ "will-claude-discover-dark-matter": {
+  "tries": 1,
+  "ok": "anthropic-will-claude-discover-dark-matter"
  }
 }
