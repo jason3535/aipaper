@@ -6,7 +6,14 @@
   <atom:link href="https://aipaper.jasonlin.tech/feed.xml" rel="self" type="application/rss+xml"/>
   <description>著名 AI 学者的代表论文与长文，逐段中英对照 · 核心贡献 · 论文问答</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 23 Dec 2026 03:23:53 -0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 03:23:36 -0000</lastBuildDate>
+  <item>
+    <title>构建全数学黄金库的工具 — Anthropic</title>
+    <link>https://aipaper.jasonlin.tech/#/paper/anthropic-tools-for-a-golden-library</link>
+    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-tools-for-a-golden-library/</guid>
+    <pubDate>Fri, 25 Dec 2026 03:23:36 -0000</pubDate>
+    <description>Lean 内核能机械验证证明，但真正的风险在于定义与定理陈述，因此数学界不仅需要共享库，还需要构建和信任这些库的工具与审计记录。</description>
+  </item>
   <item>
     <title>Claude 会发现暗物质吗？不会，但它能帮上大忙 — Anthropic</title>
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-will-claude-discover-dark-matter</link>
@@ -40,7 +47,7 @@
     <link>https://aipaper.jasonlin.tech/#/paper/anthropic-economic-index-december-2026-report</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/anthropic-economic-index-december-2026-report/</guid>
     <pubDate>Wed, 16 Dec 2026 03:23:34 -0000</pubDate>
-    <description>自 2022 年末以来，AI 高暴露行业的劳动生产率增速已超过 20%，但失业率和工资尚未显现 AI 影响，表明 AI 的经济效应大多仍潜藏于水面之下。</description>
+    <description></description>
   </item>
   <item>
     <title>Anthropic 经济指数数据发布：2026 年 12 月 — Anthropic</title>
@@ -208,13 +215,6 @@
     <link>https://aipaper.jasonlin.tech/#/paper/arvindnarayanan-the-missing-quadrant-in-responses</link>
     <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/arvindnarayanan-the-missing-quadrant-in-responses/</guid>
     <pubDate>Sat, 21 Nov 2026 02:38:45 -0000</pubDate>
-    <description></description>
-  </item>
-  <item>
-    <title>Fable 5.2 与参差不齐的通用人工智能 — One Useful Thing</title>
-    <link>https://aipaper.jasonlin.tech/#/paper/ethanmollick-fable-52-and-jagged-agi</link>
-    <guid isPermaLink="false">https://aipaper.jasonlin.tech/p/ethanmollick-fable-52-and-jagged-agi/</guid>
-    <pubDate>Sat, 21 Nov 2026 02:38:19 -0000</pubDate>
     <description></description>
   </item>
 </channel>

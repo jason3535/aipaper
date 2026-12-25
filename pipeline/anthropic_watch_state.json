@@ -114,5 +114,9 @@
  "will-claude-discover-dark-matter": {
   "tries": 1,
   "ok": "anthropic-will-claude-discover-dark-matter"
+ },
+ "tools-for-a-golden-library": {
+  "tries": 1,
+  "ok": "anthropic-tools-for-a-golden-library"
  }
 }
